@@ -2,90 +2,124 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contact - [Website Name]</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact - Girls Who Walk Preston</title>
   <link rel="stylesheet" href="style.css" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" 
-        integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
-  <link href="https://fonts.googleapis.com/css2?family=Lilita+One&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lilita+One&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+        integrity="sha512-Avb2QiuDEEvB4bZJYdft2mNjVShBftLdPG8FJ0V7irTLQ8Uo0qcPxh4Plq7G5tGm0rU+1SPhVotteLpBERwTkw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
 <body>
-<div id="header-include"></div>
 
+<header>
+  <div class="nav-container">
+    <a href="index.html" class="nav-brand">
+      <img src="assets/logo.png" alt="Girls Who Walk Preston" class="nav-logo" />
+      <span class="nav-title">Girls Who Walk Preston</span>
+    </a>
+    <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+    <nav id="nav-menu" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="team.html">Our Team</a>
+      <a href="events.html">Events</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
 
 <main>
-  <section class="contact-intro">
-    <h2>Get in touch!</h2>
-    <p>
-      Find us on social media, or use the form below to get in touch with us directly!
-    </p>
-    <div class="social-centered">
-      <a href="https://instagram.com/girlswhowalkpreston" target="_blank" aria-label="Instagram">
-        <i class="fab fa-instagram"></i>
-      </a>
-      <a href="https://tiktok.com/@girlswhowalkpreston" target="_blank" aria-label="TikTok">
-        <i class="fab fa-tiktok"></i>
-      </a>
+
+  <div class="page-hero">
+    <h1>Get in Touch</h1>
+    <p>We'd love to hear from you &mdash; find us on social media or send us a message below</p>
+  </div>
+
+  <div class="container">
+    <div class="contact-grid">
+
+      <!-- Left: Social info -->
+      <div class="contact-info">
+        <h2>Find Us Online</h2>
+        <p>
+          The best way to stay up to date with walks and events is to follow us on Instagram and TikTok,
+          where we post regular updates, photos, and announcements.
+        </p>
+        <div class="contact-social-links">
+          <a href="https://instagram.com/girlswhowalkpreston" target="_blank" rel="noopener" class="contact-social-link">
+            <i class="fab fa-instagram"></i>
+            <span>@girlswhowalkpreston</span>
+          </a>
+          <a href="https://tiktok.com/@girlswhowalkpreston" target="_blank" rel="noopener" class="contact-social-link">
+            <i class="fab fa-tiktok"></i>
+            <span>@girlswhowalkpreston</span>
+          </a>
+        </div>
+
+        <h2 style="margin-top: 2rem;">Have a Question?</h2>
+        <p>
+          Before getting in touch, have a look at our <a href="faq.html">FAQ page</a> &mdash; your
+          question might already be answered there! Otherwise, fill in the form and we'll get back to
+          you as soon as we can.
+        </p>
+      </div>
+
+      <!-- Right: Contact form -->
+      <div class="form-card">
+        <h2>Send a Message</h2>
+        <form action="https://formsubmit.co/grace@girlswhowalkpreston.org" method="POST">
+          <input type="hidden" name="_next" value="https://girlswhowalkpreston.org" />
+          <input type="hidden" name="_captcha" value="false" />
+
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="Your email address" required />
+          </div>
+
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="What's it about?" required />
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Your message..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn-submit">Send Message</button>
+        </form>
+      </div>
+
     </div>
-  </section>
+  </div>
 
-  <section class="contact-form">
-    <form action="https://formsubmit.co/grace@girlswhowalkpreston.org" method="POST">
-      <div class="form-group">
-        <label for="name">Name</label>
-        <input type="text" id="name" name="name" placeholder="Your Name" required>
-      </div>
-
-      <div class="form-group">
-        <label for="email">Email</label>
-        <input type="email" id="email" name="email" placeholder="Email Address" required>
-      </div>
-
-      <div class="form-group">
-        <label for="subject">Subject</label>
-        <input type="text" id="subject" name="subject" placeholder="Subject" required>
-      </div>
-
-      <div class="form-group">
-        <label for="message">Message</label>
-        <textarea id="message" name="message" rows="5" placeholder="Enter your message here" required></textarea>
-      </div>
-
-      <button type="submit">Send Message</button>
-
-      <input type="hidden" name="_next" value="https://girlswhowalkpreston.org">
-    </form>
-  </section>
 </main>
 
-<footer>&copy; 2025 Girls Who Walk Preston</footer>
+<footer>
+  <div class="footer-inner">
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="team.html">Our Team</a>
+      <a href="events.html">Events</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="footer-social">
+      <a href="https://instagram.com/girlswhowalkpreston" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      <a href="https://tiktok.com/@girlswhowalkpreston" target="_blank" rel="noopener" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+    </div>
+    <p class="footer-copy">&copy; 2025 Girls Who Walk Preston. All rights reserved.</p>
+  </div>
+</footer>
+
 <script src="script.js"></script>
-<script>
-  fetch('partials/header.html')
-    .then(response => response.text())
-    .then(data => {
-      document.getElementById('header-include').innerHTML = data;
-
-      // Then run any nav logic
-      const toggleButton = document.getElementById('menu-toggle');
-      const navMenu = document.getElementById('nav-menu');
-
-      if (toggleButton && navMenu) {
-        toggleButton.addEventListener('click', () => {
-          navMenu.classList.toggle('show');
-        });
-      }
-
-      // Add active class
-      const navLinks = document.querySelectorAll('nav a');
-      const path = window.location.pathname.split('/').pop();
-
-      navLinks.forEach(link => {
-        if (link.getAttribute('href') === path || (link.getAttribute('href') === 'index.html' && path === '')) {
-          link.classList.add('active');
-        }
-      });
-    });
-</script>
 </body>
 </html>

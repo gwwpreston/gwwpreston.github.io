@@ -2,60 +2,74 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <title>About - [Website Name]</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Events - Girls Who Walk Preston</title>
   <link rel="stylesheet" href="style.css" />
-    <link href="https://fonts.googleapis.com/css2?family=Lilita+One&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lilita+One&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+        integrity="sha512-Avb2QiuDEEvB4bZJYdft2mNjVShBftLdPG8FJ0V7irTLQ8Uo0qcPxh4Plq7G5tGm0rU+1SPhVotteLpBERwTkw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
 <body>
-<div id="header-include"></div>
 
-  <main>
-    <h2 style="margin-bottom: 1em;">Upcoming Events</h2>
-    Check out our calendar below to see all upcoming events. We hope to see you there!
-    
-<section id="events" style="padding: 1em 0;">
-  <div class="calendar-container">
-    <iframe 
-      src="https://calendar.google.com/calendar/embed?src=gwwcalendar%40gmail.com&ctz=Europe%2FLondon"
-      style="border: 0;" 
-      frameborder="0" 
-      scrolling="no"
-      allowfullscreen>
-    </iframe>
+<header>
+  <div class="nav-container">
+    <a href="index.html" class="nav-brand">
+      <img src="assets/logo.png" alt="Girls Who Walk Preston" class="nav-logo" />
+      <span class="nav-title">Girls Who Walk Preston</span>
+    </a>
+    <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+    <nav id="nav-menu" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="team.html">Our Team</a>
+      <a href="events.html">Events</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact</a>
+    </nav>
   </div>
-</section>
+</header>
 
+<main>
 
+  <div class="page-hero">
+    <h1>Upcoming Events</h1>
+    <p>Find your next walk and come join us &mdash; no sign-up needed, just turn up!</p>
+  </div>
 
-  </main>
-  <footer>&copy; 2025 Girls Who Walk Preston</footer>
-  <script src="script.js"></script>
-<script>
-  fetch('partials/header.html')
-    .then(response => response.text())
-    .then(data => {
-      document.getElementById('header-include').innerHTML = data;
+  <div class="container">
+    <div class="calendar-container">
+      <iframe
+        src="https://calendar.google.com/calendar/embed?src=gwwcalendar%40gmail.com&ctz=Europe%2FLondon"
+        style="border: 0;"
+        frameborder="0"
+        scrolling="no"
+        allowfullscreen
+        title="Girls Who Walk Preston Events Calendar">
+      </iframe>
+    </div>
+  </div>
 
-      // Then run any nav logic
-      const toggleButton = document.getElementById('menu-toggle');
-      const navMenu = document.getElementById('nav-menu');
+</main>
 
-      if (toggleButton && navMenu) {
-        toggleButton.addEventListener('click', () => {
-          navMenu.classList.toggle('show');
-        });
-      }
+<footer>
+  <div class="footer-inner">
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="team.html">Our Team</a>
+      <a href="events.html">Events</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="footer-social">
+      <a href="https://instagram.com/girlswhowalkpreston" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      <a href="https://tiktok.com/@girlswhowalkpreston" target="_blank" rel="noopener" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+    </div>
+    <p class="footer-copy">&copy; 2025 Girls Who Walk Preston. All rights reserved.</p>
+  </div>
+</footer>
 
-      // Add active class
-      const navLinks = document.querySelectorAll('nav a');
-      const path = window.location.pathname.split('/').pop();
-
-      navLinks.forEach(link => {
-        if (link.getAttribute('href') === path || (link.getAttribute('href') === 'index.html' && path === '')) {
-          link.classList.add('active');
-        }
-      });
-    });
-</script>
+<script src="script.js"></script>
 </body>
 </html>

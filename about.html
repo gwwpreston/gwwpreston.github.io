@@ -2,46 +2,125 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <title>About - [Website Name]</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us - Girls Who Walk Preston</title>
   <link rel="stylesheet" href="style.css" />
-    <link href="https://fonts.googleapis.com/css2?family=Lilita+One&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lilita+One&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+        integrity="sha512-Avb2QiuDEEvB4bZJYdft2mNjVShBftLdPG8FJ0V7irTLQ8Uo0qcPxh4Plq7G5tGm0rU+1SPhVotteLpBERwTkw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
 <body>
-<div id="header-include"></div>
 
+<header>
+  <div class="nav-container">
+    <a href="index.html" class="nav-brand">
+      <img src="assets/logo.png" alt="Girls Who Walk Preston" class="nav-logo" />
+      <span class="nav-title">Girls Who Walk Preston</span>
+    </a>
+    <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+    <nav id="nav-menu" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="team.html">Our Team</a>
+      <a href="events.html">Events</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
 
-  <main>
-    <h2>About Us</h2>
-    <p>something here x</p>
-  </main>
-  <footer>&copy; 2025 Girls Who Walk Preston</footer>
-  <script src="script.js"></script>
-<script>
-  fetch('partials/header.html')
-    .then(response => response.text())
-    .then(data => {
-      document.getElementById('header-include').innerHTML = data;
+<main>
 
-      // Then run any nav logic
-      const toggleButton = document.getElementById('menu-toggle');
-      const navMenu = document.getElementById('nav-menu');
+  <div class="page-hero">
+    <h1>About Us</h1>
+    <p>Get to know who we are and what we're all about</p>
+  </div>
 
-      if (toggleButton && navMenu) {
-        toggleButton.addEventListener('click', () => {
-          navMenu.classList.toggle('show');
-        });
-      }
+  <div class="container">
+    <div class="about-body">
 
-      // Add active class
-      const navLinks = document.querySelectorAll('nav a');
-      const path = window.location.pathname.split('/').pop();
+      <p>
+        Girls Who Walk Preston is a free walking and social group based in Preston, Lancashire. We were
+        founded with one simple goal: to create a safe, welcoming space where women and non-binary people
+        can connect with each other through the joy of walking.
+      </p>
 
-      navLinks.forEach(link => {
-        if (link.getAttribute('href') === path || (link.getAttribute('href') === 'index.html' && path === '')) {
-          link.classList.add('active');
-        }
-      });
-    });
-</script>
+      <p>
+        Whether you're looking to make new friends, explore more of the local area, or just get outside
+        more often, we'd love to have you along. You don't need to be a seasoned hiker &mdash; our walks
+        are relaxed, social, and open to everyone.
+      </p>
+
+      <h2>Our Story</h2>
+      <p>
+        What started as a small idea has grown into a thriving community with new members joining every single
+        week. We meet regularly for walks around Preston and the surrounding area, and sometimes organise social
+        events too. There's no membership required, no fees, and no pressure &mdash; just good company and
+        fresh air.
+      </p>
+
+      <p>
+        Across our socials, you'll see us use the tagline <em>"for the girls, gays and theys"</em>. That sums
+        us up pretty well. We are proud to be trans inclusive and welcome anyone who shares our values of
+        kindness, community, and connection.
+      </p>
+
+      <h2>Our Values</h2>
+
+      <div class="values-grid">
+        <div class="value-card">
+          <span class="icon">&#x1F91D;</span>
+          <h3>Inclusive</h3>
+          <p>Open to all women and non-binary people. Trans inclusive, always.</p>
+        </div>
+        <div class="value-card">
+          <span class="icon">&#x1F4B8;</span>
+          <h3>Free</h3>
+          <p>No costs, no memberships. All walks are free to attend.</p>
+        </div>
+        <div class="value-card">
+          <span class="icon">&#x1F33F;</span>
+          <h3>Outdoorsy</h3>
+          <p>Getting outside, exploring Preston and beyond, one walk at a time.</p>
+        </div>
+        <div class="value-card">
+          <span class="icon">&#x1F49C;</span>
+          <h3>Community</h3>
+          <p>Building real friendships through shared experiences and fresh air.</p>
+        </div>
+      </div>
+
+      <h2>Come Join Us</h2>
+      <p>
+        You're always welcome to just turn up &mdash; no need to message ahead or sign up. Check our
+        <a href="events.html">events calendar</a> to find the next walk near you, and if you have any
+        questions, take a look at our <a href="faq.html">FAQ</a> or <a href="contact.html">get in touch</a>.
+      </p>
+
+    </div>
+  </div>
+
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="team.html">Our Team</a>
+      <a href="events.html">Events</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="footer-social">
+      <a href="https://instagram.com/girlswhowalkpreston" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      <a href="https://tiktok.com/@girlswhowalkpreston" target="_blank" rel="noopener" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+    </div>
+    <p class="footer-copy">&copy; 2025 Girls Who Walk Preston. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
