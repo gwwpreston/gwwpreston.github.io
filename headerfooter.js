@@ -1,7 +1,7 @@
 const header = document.querySelector('header');
 const footer = document.querySelector('footer');
 
-window.addEventListener('load', function () {
+window.addEventListener('DOMContentLoaded', function () {
     header.innerHTML= `
     <div class="nav-container">
         <a href="index.html" class="nav-brand">
@@ -38,4 +38,31 @@ window.addEventListener('load', function () {
             <a href="safety.html">Safety Guidelines</a>
         </div>
     </div>`;
+
+    // Hamburger menu toggle
+    const hamburger = document.getElementById('hamburger');
+    const navMenu = document.getElementById('nav-menu');
+
+    if (hamburger && navMenu) {
+        hamburger.addEventListener('click', () => {
+        const isOpen = navMenu.classList.toggle('open');
+        hamburger.setAttribute('aria-expanded', isOpen);
+        });
+
+        document.addEventListener('click', (e) => {
+        if (!hamburger.contains(e.target) && !navMenu.contains(e.target)) {
+            navMenu.classList.remove('open');
+            hamburger.setAttribute('aria-expanded', 'false');
+        }
+        });
+    }
+
+    // Active nav link
+    const path = window.location.pathname.split('/').pop() || 'index.html';
+    document.querySelectorAll('nav a').forEach(link => {
+        const href = link.getAttribute('href');
+        if (href === path || (href === 'index.html' && path === '')) {
+        link.classList.add('active');
+        }
+    });
 });

@@ -108,8 +108,6 @@ nav a:hover {
 
 nav a.active {
   background: rgba(255, 255, 255, 0.25);
-  text-decoration: underline;
-  text-underline-offset: 3px;
 }
 
 /* Hamburger button */
