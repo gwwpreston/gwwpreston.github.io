@@ -1,8 +1,11 @@
 /* === Variables === */
 :root {
-  --blue: #94bbff;
-  --blue-mid: #7288b1;
-  --blue-dark: #6c82aa;
+  --blue: #a1caf9;
+  --blue-mid: #8db5ee;
+  --blue-dark: #5f85c5;
+  --blue-deep: #0b1d73;
+  --blue-bold: #004aad;
+  --blue-bright: #6fb2ff;
   --blue-light: #e8f0ff;
   --blue-xlight: #f4f7ff;
   --white: #fff;
@@ -30,7 +33,7 @@ html {
 body {
   font-family: 'Lilita One', sans-serif;
   color: var(--text);
-  background: var(--blue-xlight);
+  background: var(--blue-light);
   min-height: 100vh;
   display: flex;
   flex-direction: column;
@@ -38,7 +41,7 @@ body {
 }
 
 a {
-  color: var(--blue-mid);
+  color: var(--blue-dark);
 }
 
 /* ============================================================
@@ -73,7 +76,7 @@ header {
 }
 
 .nav-logo {
-  height: 48px;
+  height: 60px;
   width: auto;
 }
 
@@ -240,7 +243,7 @@ main {
 }
 
 .hero-logo {
-  width: 140px;
+  width: 160px;
   height: auto;
   margin-bottom: 1.25rem;
   filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.18));
@@ -248,7 +251,7 @@ main {
 
 .hero h1 {
   font-size: clamp(2rem, 6vw, 3.6rem);
-  color: var(--blue-mid);
+  color: var(--blue-dark);
   text-shadow: 2px 2px 10px rgba(255, 255, 255, 0.8);
   margin-bottom: 0.6rem;
   line-height: 1.1;
@@ -765,7 +768,7 @@ textarea {
   color: var(--text);
   transition: border-color 0.2s ease;
   outline: none;
-  background: var(--blue-xlight);
+  background: var(--blue-light);
   width: 100%;
 }
 
