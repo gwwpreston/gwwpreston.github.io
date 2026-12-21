@@ -11,7 +11,7 @@ window.addEventListener('DOMContentLoaded', function () {
         <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">&#9776;</button>
         <nav id="nav-menu" aria-label="Main navigation">
             <a href="index.html">Home</a>
-            <a href="team.html">Our Team</a>
+            <a href="about.html">About Us</a>
             <a href="events.html">Events</a>
             <a href="faq.html">FAQs</a>
             <a href="contact.html">Contact Us</a>
@@ -23,7 +23,6 @@ window.addEventListener('DOMContentLoaded', function () {
         <div class="footer-links">
             <a href="index.html">Home</a>
             <a href="about.html">About Us</a>
-            <a href="team.html">Our Team</a>
             <a href="events.html">Events</a>
             <a href="faq.html">FAQs</a>
             <a href="contact.html">Contact Us</a>
@@ -32,12 +31,14 @@ window.addEventListener('DOMContentLoaded', function () {
             <a href="https://instagram.com/girlswhowalkpreston" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
             <a href="https://tiktok.com/@girlswhowalkpreston" target="_blank" rel="noopener" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
             </div>
-        <p class="footer-copy">&copy; 2027 Girls Who Walk Preston. All rights reserved.</p>
+        <p class="footer-copy">&copy; <span id="year"></span> Girls Who Walk Preston. All rights reserved.</p>
         <div class="footer-policies">
             <a href="privacy.html">Privacy Policy</a>
             <a href="safety.html">Safety Guidelines</a>
         </div>
     </div>`;
+
+    document.getElementById('year').textContent = new Date().getFullYear();
 
     // Hamburger menu toggle
     const hamburger = document.getElementById('hamburger');
