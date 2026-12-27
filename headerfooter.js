@@ -31,6 +31,8 @@ window.addEventListener('DOMContentLoaded', function () {
         <div class="footer-social">
             <a href="https://instagram.com/girlswhowalkpreston" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
             <a href="https://tiktok.com/@girlswhowalkpreston" target="_blank" rel="noopener" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+            <a href="https://www.facebook.com/girlswhowalkpreston/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+            <a href="https://www.linkedin.com/company/girlswhowalkpreston/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
             </div>
         <p class="footer-copy">&copy; 2027 Girls Who Walk Preston. All rights reserved.</p>
         <div class="footer-policies">
